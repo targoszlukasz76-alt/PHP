@@ -1,0 +1,6 @@
+INSERT INTO zawody_wedkarskie VALUES ("","2","4","2021-09-28","Andrzej Nowak");
+
+SELECT id, data_zawodow
+FROM zawody_wedkarskie
+WHERE sedzia = "Krzysztof Dobrowolski";
+
