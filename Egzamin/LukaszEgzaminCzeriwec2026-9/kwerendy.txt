@@ -1,0 +1,18 @@
+SELECT kelnerzy.imie, kelnerzy.nazwisko
+FROM kelnerzy
+ORDER BY kelnerzy.nazwisko DESC;
+
+SELECT COUNT(zamowienia.id)
+FROM zamowienia
+INNER JOIN stoliki ON zamowienia.idStolika = stoliki.id
+WHERE stoliki.sala = 1 AND stoliki.numerStolika = 3;
+
+SELECT nazwa 
+FROM Potrawy 
+JOIN ZamowieniaPotrawy ON idPotrawy = Potrawy.id 
+JOIN Zamowienia ON idZamowienia = Zamowienia.id 
+WHERE DATE(Zamowienia.dataZlozenia) = "2024-06-09";
+
+CREATE USER administrator@localhost identified by "boss123!";
+
+ALTER TABLE potrawy CHANGE cena cena decimal(4,2);

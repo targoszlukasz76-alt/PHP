@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styl.css">
+    <title>Restauracja Marchewka</title>
+</head>
+<body>
+    <header id="naglowek">
+        <section id="section1" class="lewy">
+            <h1>Restauracja Marchewka</h1>
+            <h3>Twoje wegetariańskie miejsce na mapie miasta</h3>
+        </section>
+        <section id="section2" class="prawy">
+            <img src="logo.png" alt="logo">
+        </section>
+    </header>
+    <main id="glowny">
+        <section id="section3" class="lewy">
+            <h4>Twoje zamówienie</h4>
+            <ul>
+
+            </ul>
+            <button type="button" id="wyczysc" onclick="usunZamowienie()">Wyczyść</button>
+            <button type="button" id="zatwierdz" onclick="potwierdzZamowienie()">Zatwierdź</button>
+        </section>
+        <section id="section4" class="prawy">
+            <div class="potrawa" onclick="dodajPotrawe('Naleśniki')">
+                <img src="nalesniki.webp" alt="Naleśniki" >
+                <p>Naleśniki</p><br>
+            </div>
+            <div class="potrawa" onclick="dodajPotrawe('Lasagne szpinakowa')">
+                <img src="lasagne.webp" alt="Lasagne szpinakowa" >
+                <p>Lasagna szpinakowa</p><br>
+            </div>
+            <div class="potrawa" onclick="dodajPotrawe('Pieczona marchewka')">
+                <img src="marchewka.webp" alt="Pieczona marchewka" >
+                <p>Pieczona marchewka</p><br>
+            </div>
+            <div class="potrawa"onclick="dodajPotrawe('Wege rosół')">
+                <img src="rosol.webp" alt="Wege rosół" >
+                <p>Wege rosół</p><br>
+            </div>
+            <div class="potrawa" onclick="dodajPotrawe('Tarta szparagowa')">
+                <img src="tarta.webp" alt="Tarta szparagowa" >
+                <p>Tarta szparagowa</p><br>
+            </div>
+            <div class="potrawa" onclick="dodajPotrawe('Kompot')">
+                <img src="kompot.webp" alt="Kompot" >
+                <p>Kompot</p><br>
+            </div>
+        </section>
+    </main>
+    <footer id="stopka">
+        <p>Wykonał: Łukasz</p>
+    </footer>
+</body>
+<script>
+    function dodajPotrawe(potrawa){
+        let dodaj = document.createElement("li");
+        dodaj.innerHTML = potrawa;
+        document.querySelector("ul").appendChild(dodaj);
+    }
+    function usunZamowienie(){
+        document.querySelector('ul').innerHTML = "";
+    }
+    function potwierdzZamowienie(){
+        alert('Zamówienie zostało przekazane do realizacji');
+        document.querySelector('ul').innerHTML = "";
+    }
+</script>
+</html>
